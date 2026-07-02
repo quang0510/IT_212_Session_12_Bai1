@@ -1,0 +1,21 @@
+
+PROMPT 1
+
+"Hãy đóng vai một Senior Business Analyst có 10 năm kinh nghiệm trong lĩnh vực FinTech/Ngân hàng số. 
+Ngân hàng số ABC Bank đang muốn số hóa hoàn toàn quy trình mở thẻ qua eKYC. 
+Luồng cơ bản: Khách hàng tải app -> Đăng ký thông tin cơ bản -> Chụp ảnh 2 mặt CCCD -> Quét khuôn mặt (Liveness check) -> Hệ thống đối chiếu dữ liệu -> Cấp số tài khoản tự động nếu hợp lệ. 
+Mục tiêu cốt lõi của ngân hàng là 'Zero manual operation' – giảm thiểu tối đa sự can thiệp của giao dịch viên.
+
+Dựa trên thông tin trên, hãy phân tích hệ thống và trả về các thành phần sau:
+1. Actors (Các tác nhân tham gia hệ thống).
+2. Business Flow (Luồng nghiệp vụ từng bước).
+3. Functional Requirements (Yêu cầu chức năng).
+4. Non-Functional Requirements (Yêu cầu phi chức năng: bảo mật, hiệu năng...).
+5. Assumptions & Business Rules (Giả định và Quy tắc nghiệp vụ của ngân hàng)."
+
+---
+PROMPT 2 
+
+"Dựa trên kết quả phân tích hệ thống eKYC ở trên, hãy tiếp tục sinh ra các tài liệu sau để phục vụ cho đội phát triển phần mềm:
+1. Danh sách User Story (Viết chuẩn theo cấu trúc: As a... I want to... So that...).
+2. Danh sách Use Case (Ghi rõ Tên Use Case, Actor và Mục đích)."
